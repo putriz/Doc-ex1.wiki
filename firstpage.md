@@ -1,7 +1,9 @@
 Welcome to the Doc-ex1 wiki!
 
 mkdir Test; -- creates a directory called Test
+
 cd Test; -- change the current directory to Test
+
 xxd moorthy.jpg -- creates a hex dump of the image file
 
 1. Yes I have taken Data Structures.
