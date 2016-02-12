@@ -6,6 +6,6 @@ cd Test; -- change the current directory to Test
 
 xxd moorthy.jpg -- creates a hex dump of the image file
 
-1. Yes I have taken Data Structures.
-2. I am getting familiar with git and github in this class.
-3. My favorite programming language is C++ for now.
+* Yes I have taken Data Structures.
+* I am getting familiar with git and github in this class.
+* My favorite programming language is C++ for now.
