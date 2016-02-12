@@ -1,4 +1,4 @@
-h1 Section Header
-
-#bullet
+Section Header
+==============
+- bullet
 
